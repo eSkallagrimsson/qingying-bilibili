@@ -1,0 +1,10 @@
+{
+  "versionCode": 10095,
+  "versionName": "1.0.95",
+  "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
+  "size": 6605987,
+  "md5": "2ceb54733bde5907dbdb9856ad9a16cf",
+  "changelog": "本次更新：\n1. 全屏时左侧上下划调音量（上划增大、下划减小），右侧调亮度\n2. 评论排序修正：按点赞最多排最前、按时间最近排最前\n3. 设置里的弹幕设置托盘改为默认收起\n4. 弹幕识别空降改为默认关闭，开关移入「我的 - 空降列表」\n5. 全屏点一下屏幕，进度条和弹幕发送框一起弹出\n6. 播放流畅度优化，明显减少卡顿与掉帧\n7. 更新下载更稳定：断线自动续传重试，支持多段并发加速\n8. 直播支持画中画小窗，切出去也能继续看\n9. 搜索联想下拉不再被输入法遮挡\n10. 设置中新增「清理缓存」，分项显示各类占用并可单独清理\n11. 历史记录页新增「清空全部」\n12. 兼容性诊断支持一键复制报告",
+  "forceUpdate": false,
+  "minSupported": 10000
+}

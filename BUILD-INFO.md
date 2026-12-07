@@ -1,0 +1,98 @@
+# 构建产物与第三方组件说明
+
+## 构建信息
+
+| 项目 | 值 |
+|---|---|
+| 应用名 | 轻映 |
+| 包名 | `com.qingying.app` |
+| 版本名 | 1.0.95 |
+| 版本号 | 10095 |
+| 构建类型 | debug（已用 debug 签名，可直接安装） |
+| minSdk | 24（Android 7.0） |
+| targetSdk | 34（Android 14） |
+| compileSdk | 34 |
+
+## 第三方组件
+
+本应用使用了以下开源组件，均遵循其原有许可证：
+
+| 组件 | 版本 | 许可证 | 用途 |
+|---|---|---|---|
+| AndroidX Media3 (ExoPlayer) | 1.4.1 | Apache 2.0 | 视频播放内核 |
+| OkHttp | 4.12.0 | Apache 2.0 | HTTP 请求（更新下载） |
+| AndroidX Core | 1.13.1 | Apache 2.0 | Android 兼容库 |
+
+**未使用**：任何广告 SDK、统计 SDK、崩溃上报 SDK、推送 SDK。
+
+## 网络请求说明
+
+应用发出的所有网络请求目标域名：
+
+| 域名 | 用途 |
+|---|---|
+| `api.bilibili.com` | 官方业务接口 |
+| `api.live.bilibili.com` | 直播接口 |
+| `api.biliapi.net` | 官方备用接口 |
+| `data.bilibili.com` | 指纹接口（buvid） |
+| `*.bilivideo.com` / `*.hdslb.com` | 视频流与图片 CDN |
+| `wbapp-*.apps.workbuddy.host` | 应用内更新（自有发布地址） |
+
+**不存在**任何第三方统计、广告、分析类域名。
+
+## 本地存储
+
+| 位置 | 内容 | 卸载是否清除 |
+|---|---|---|
+| WebView localStorage | 设置、播放进度、登录凭证、搜索历史 | ✅ |
+| `getExternalFilesDir/downloads` | 离线缓存的视频文件 | ✅ |
+| `getExternalFilesDir/update` | 下载的更新安装包 | ✅ |
+| 系统剪贴板 | 仅「复制诊断报告」时写入 | 系统管理 |
+
+**不上传**上述任何数据到本应用作者或第三方服务器。
+
+## 权限使用说明
+
+| 权限 | 何时申请 | 用途 |
+|---|---|---|
+| `INTERNET` | 安装时授予 | 所有网络请求 |
+| `ACCESS_NETWORK_STATE` | 安装时授予 | 判断在线/离线 |
+| `FOREGROUND_SERVICE` | 安装时授予 | 后台播放、画中画 |
+| `POST_NOTIFICATIONS` | Android 13+ 运行时 | 播放控制通知 |
+| `REQUEST_INSTALL_PACKAGES` | 安装更新时跳转设置 | 应用内更新 |
+| `WRITE_EXTERNAL_STORAGE` | Android 9 及以下 | 离线缓存写入 |
+
+**未申请**：定位、相机、麦克风、通讯录、短信、通话记录、读取其他应用列表。
+
+## 签名信息
+
+本 APK 使用 Android debug 签名，指纹如下（供校验来源使用）：
+
+```
+签名算法: SHA-256 with RSA
+证书主体: CN=Android Debug, O=Android, C=US
+```
+
+该签名是 Android 开发默认的调试签名，**不能作为来源可信的证明**。请以 MD5 校验值和本仓库的发布记录为准。
+
+## 更新机制
+
+应用内「检查更新」请求：
+
+```
+https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/version.json
+```
+
+返回 JSON 后比对 `versionCode`，有新版本则下载 `apkUrl` 并校验 `md5`，通过后调起系统安装器。
+
+若该地址失效，应用内更新会提示失败，但**不影响正常使用**。
+
+## 已知限制
+
+| 限制 | 原因 |
+|---|---|
+| 无法去除画面水印 | 水印由 UP 主上传时压入画面，非客户端可改 |
+| 不支持付费课程/充电专属 | 无对应权限，且不做越权 |
+| 1080P+ 需账号本身有权限 | 遵循官方权限体系 |
+| 不支持 DASH 1080P 离线缓存 | 需合并音视频轨，尚未实现 |
+| 官方接口变更可能导致功能失效 | 依赖非公开接口，无稳定性保证 |
