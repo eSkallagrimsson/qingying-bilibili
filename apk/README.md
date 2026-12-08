@@ -1,16 +1,16 @@
-# 轻映 v1.0.95
+# 轻映 v1.0.97
 
 一个自用的哔哩哔哩 Android 第三方客户端。
 
 ## 下载
 
-**安装包**：[`QingYing-v1.0.95.apk`](QingYing-v1.0.95.apk)
+**安装包**：[`QingYing-v1.0.97.apk`](QingYing-v1.0.97.apk)
 
 | 项目 | 值 |
 |---|---|
-| 版本 | 1.0.95 |
+| 版本 | 1.0.97 |
 | 大小 | 6,605,987 字节（6.3 MB） |
-| MD5 | `2ceb54733bde5907dbdb9856ad9a16cf` |
+| MD5 | `98594ba91d55808871047d85679d9521` |
 | 最低系统 | Android 7.0（API 24） |
 | 目标系统 | Android 14（API 34） |
 
@@ -20,13 +20,13 @@
 
 ```bash
 # Linux / macOS
-md5sum QingYing-v1.0.95.apk
+md5sum QingYing-v1.0.97.apk
 
 # Windows PowerShell
-Get-FileHash QingYing-v1.0.95.apk -Algorithm MD5
+Get-FileHash QingYing-v1.0.97.apk -Algorithm MD5
 ```
 
-应输出 `2ceb54733bde5907dbdb9856ad9a16cf`。
+应输出 `98594ba91d55808871047d85679d9521`。
 
 ## 本次更新
 
