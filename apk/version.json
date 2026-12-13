@@ -1,15 +1,15 @@
 {
-  "versionCode": 10101,
-  "versionName": "1.0.101",
+  "versionCode": 10102,
+  "versionName": "1.0.102",
   "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
   "apkUrls": [
     "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.101/QingYing-v1.0.101.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.101.apk"
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.102/QingYing-v1.0.102.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.102.apk"
   ],
-  "size": 6784841,
-  "md5": "b505cf599c9eabb1a47fcfdbbff5b00a",
-  "changelog": "本次更新：\n1. 个人空间「加载更多」不再失败，可以一直翻到全部投稿\n2. 评论区图片恢复正常显示，点开可全屏放大查看\n3. 发评论支持附带图片，最多 4 张\n4. 推荐页滑到最顶后再上划，会直接推一批新内容\n5. 合集内自动连播下一集（播放设置里可关闭）\n6. 搜索改为按相关度展示，搜「俄乌」这类词也能找到相关内容",
+  "size": 6621743,
+  "md5": "dfadaf1da9a68e074971e651702f1b08",
+  "changelog": "1. 搜索改走 B 站 App 官方签名通道，一次请求拿到视频和 UP 主，不再触发网页搜索的验证挑战\n2. 统一风控拦截判定：遇到 412/403 立即切换备用通道，不再无意义重试\n3. 搜索、播放地址等接口的通道降级逻辑共用同一套骨架，稳定性更好",
   "forceUpdate": false,
   "minSupported": 10000
 }
