@@ -6,8 +6,8 @@
 |---|---|
 | 应用名 | 轻映 |
 | 包名 | `com.qingying.app` |
-| 版本名 | 1.0.97 |
-| 版本号 | 10097 |
+| 版本名 | 1.0.101 |
+| 版本号 | 10101 |
 | 构建类型 | debug（已用 debug 签名，可直接安装） |
 | minSdk | 24（Android 7.0） |
 | targetSdk | 34（Android 14） |
@@ -58,6 +58,8 @@
 | `INTERNET` | 安装时授予 | 所有网络请求 |
 | `ACCESS_NETWORK_STATE` | 安装时授予 | 判断在线/离线 |
 | `FOREGROUND_SERVICE` | 安装时授予 | 后台播放、画中画 |
+| `FOREGROUND_SERVICE_MEDIA_PLAYBACK` | 安装时授予（Android 14+） | 播放前台服务类型声明 |
+| `WAKE_LOCK` | 安装时授予 | 熄屏/后台播放时保持 CPU 运行 |
 | `POST_NOTIFICATIONS` | Android 13+ 运行时 | 播放控制通知 |
 | `REQUEST_INSTALL_PACKAGES` | 安装更新时跳转设置 | 应用内更新 |
 | `WRITE_EXTERNAL_STORAGE` | Android 9 及以下 | 离线缓存写入 |
@@ -83,9 +85,16 @@
 https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/version.json
 ```
 
-返回 JSON 后比对 `versionCode`，有新版本则下载 `apkUrl` 并校验 `md5`，通过后调起系统安装器。
+返回 JSON 后比对 `versionCode`，有新版本则按 `apkUrls`（多源列表）依次测速择优，支持 HTTP Range 时启用 4 段并发下载与断点续传，下载完成后校验 `md5`，通过后调起系统安装器。
 
-若该地址失效，应用内更新会提示失败，但**不影响正常使用**。
+`apkUrls` 中的备用源：
+
+| 地址 | 说明 |
+|---|---|
+| `gh-proxy.com` 代理的 GitHub Releases | GitHub 加速镜像 |
+| `cdn.jsdelivr.net/gh/...` | jsDelivr CDN 镜像 |
+
+任一地址可用即可完成更新。若全部失效，应用内更新会提示失败，但**不影响正常使用**。
 
 ## 已知限制
 
