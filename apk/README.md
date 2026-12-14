@@ -1,16 +1,16 @@
-# 轻映 v1.0.104
+# 轻映 v1.0.106
 
 一个自用的哔哩哔哩 Android 第三方客户端。
 
 ## 下载
 
-**安装包**：[`QingYing-v1.0.104.apk`](QingYing-v1.0.104.apk)
+**安装包**：[`QingYing-v1.0.106.apk`](QingYing-v1.0.106.apk)
 
 | 项目 | 值 |
 |---|---|
-| 版本 | 1.0.104 |
-| 大小 | 6,622,923 字节（6.5 MB） |
-| MD5 | `73b1c3390f29388036e78320f410a5b0` |
+| 版本 | 1.0.106 |
+| 大小 | 6,627,495 字节（6.5 MB） |
+| MD5 | `14e6c1f922965a7ef9b00fa95370aa07` |
 | 最低系统 | Android 7.0（API 24） |
 | 目标系统 | Android 14（API 34） |
 
@@ -20,17 +20,17 @@
 
 ```bash
 # Linux / macOS
-md5sum QingYing-v1.0.104.apk
+md5sum QingYing-v1.0.106.apk
 
 # Windows PowerShell
-Get-FileHash QingYing-v1.0.104.apk -Algorithm MD5
+Get-FileHash QingYing-v1.0.106.apk -Algorithm MD5
 ```
 
-应输出 `73b1c3390f29388036e78320f410a5b0`。
+应输出 `14e6c1f922965a7ef9b00fa95370aa07`。
 
 ## 本次更新
 
-- 充电专属视频增加试看提示：详情页说明只能试看前 1:30，试看结束提示需给 UP 主充电
+- 个人空间可取消关注已关注的UP；弹幕里的 [doge] 等表情占位显示为表情图片
 
 ## 安装
 

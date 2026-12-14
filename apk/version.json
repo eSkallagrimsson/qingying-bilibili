@@ -1,15 +1,15 @@
 {
-  "versionCode": 10104,
-  "versionName": "1.0.104",
+  "versionCode": 10106,
+  "versionName": "1.0.106",
   "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
   "apkUrls": [
     "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.104/QingYing-v1.0.104.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.104.apk"
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.106/QingYing-v1.0.106.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.106.apk"
   ],
-  "size": 6622923,
-  "md5": "73b1c3390f29388036e78320f410a5b0",
-  "changelog": "充电专属视频增加试看提示：详情页说明只能试看前 1:30，试看结束提示需给 UP 主充电",
+  "size": 6627495,
+  "md5": "14e6c1f922965a7ef9b00fa95370aa07",
+  "changelog": "个人空间可取消关注已关注的UP；弹幕里的 [doge] 等表情占位显示为表情图片",
   "forceUpdate": false,
   "minSupported": 10000
 }
