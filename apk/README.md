@@ -1,16 +1,16 @@
-# 轻映 v1.0.103
+# 轻映 v1.0.104
 
 一个自用的哔哩哔哩 Android 第三方客户端。
 
 ## 下载
 
-**安装包**：[`QingYing-v1.0.103.apk`](QingYing-v1.0.103.apk)
+**安装包**：[`QingYing-v1.0.104.apk`](QingYing-v1.0.104.apk)
 
 | 项目 | 值 |
 |---|---|
-| 版本 | 1.0.103 |
-| 大小 | 6,622,543 字节（6.5 MB） |
-| MD5 | `fc77d77727b5228f7b80c9192dc639cf` |
+| 版本 | 1.0.104 |
+| 大小 | 6,622,923 字节（6.5 MB） |
+| MD5 | `73b1c3390f29388036e78320f410a5b0` |
 | 最低系统 | Android 7.0（API 24） |
 | 目标系统 | Android 14（API 34） |
 
@@ -20,17 +20,17 @@
 
 ```bash
 # Linux / macOS
-md5sum QingYing-v1.0.103.apk
+md5sum QingYing-v1.0.104.apk
 
 # Windows PowerShell
-Get-FileHash QingYing-v1.0.103.apk -Algorithm MD5
+Get-FileHash QingYing-v1.0.104.apk -Algorithm MD5
 ```
 
-应输出 `fc77d77727b5228f7b80c9192dc639cf`。
+应输出 `73b1c3390f29388036e78320f410a5b0`。
 
 ## 本次更新
 
-- 修复搜索结果视频时长全部显示 0:00 的问题；修复偶发「加载失败」：界面重建后网络线程池被关闭，导致所有接口请求失败
+- 充电专属视频增加试看提示：详情页说明只能试看前 1:30，试看结束提示需给 UP 主充电
 
 ## 安装
 
