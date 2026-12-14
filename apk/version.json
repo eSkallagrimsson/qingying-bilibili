@@ -1,15 +1,15 @@
 {
-  "versionCode": 10102,
-  "versionName": "1.0.102",
+  "versionCode": 10103,
+  "versionName": "1.0.103",
   "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
   "apkUrls": [
     "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.102/QingYing-v1.0.102.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.102.apk"
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.103/QingYing-v1.0.103.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.103.apk"
   ],
-  "size": 6621743,
-  "md5": "dfadaf1da9a68e074971e651702f1b08",
-  "changelog": "1. 搜索改走 B 站 App 官方签名通道，一次请求拿到视频和 UP 主，不再触发网页搜索的验证挑战\n2. 统一风控拦截判定：遇到 412/403 立即切换备用通道，不再无意义重试\n3. 搜索、播放地址等接口的通道降级逻辑共用同一套骨架，稳定性更好",
+  "size": 6622543,
+  "md5": "fc77d77727b5228f7b80c9192dc639cf",
+  "changelog": "修复搜索结果视频时长全部显示 0:00 的问题；修复偶发「加载失败」：界面重建后网络线程池被关闭，导致所有接口请求失败",
   "forceUpdate": false,
   "minSupported": 10000
 }

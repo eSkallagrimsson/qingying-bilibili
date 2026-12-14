@@ -1,16 +1,16 @@
-# 轻映 v1.0.102
+# 轻映 v1.0.103
 
 一个自用的哔哩哔哩 Android 第三方客户端。
 
 ## 下载
 
-**安装包**：[`QingYing-v1.0.102.apk`](QingYing-v1.0.102.apk)
+**安装包**：[`QingYing-v1.0.103.apk`](QingYing-v1.0.103.apk)
 
 | 项目 | 值 |
 |---|---|
-| 版本 | 1.0.102 |
-| 大小 | 6,621,743 字节（6.5 MB） |
-| MD5 | `dfadaf1da9a68e074971e651702f1b08` |
+| 版本 | 1.0.103 |
+| 大小 | 6,622,543 字节（6.5 MB） |
+| MD5 | `fc77d77727b5228f7b80c9192dc639cf` |
 | 最低系统 | Android 7.0（API 24） |
 | 目标系统 | Android 14（API 34） |
 
@@ -20,19 +20,17 @@
 
 ```bash
 # Linux / macOS
-md5sum QingYing-v1.0.102.apk
+md5sum QingYing-v1.0.103.apk
 
 # Windows PowerShell
-Get-FileHash QingYing-v1.0.102.apk -Algorithm MD5
+Get-FileHash QingYing-v1.0.103.apk -Algorithm MD5
 ```
 
-应输出 `dfadaf1da9a68e074971e651702f1b08`。
+应输出 `fc77d77727b5228f7b80c9192dc639cf`。
 
 ## 本次更新
 
-1. 搜索改走 B 站 App 官方签名通道，一次请求拿到视频和 UP 主，不再触发网页搜索的验证挑战
-2. 统一风控拦截判定：遇到 412/403 立即切换备用通道，不再无意义重试
-3. 搜索、播放地址等接口的通道降级逻辑共用同一套骨架，稳定性更好
+- 修复搜索结果视频时长全部显示 0:00 的问题；修复偶发「加载失败」：界面重建后网络线程池被关闭，导致所有接口请求失败
 
 ## 安装
 
