@@ -1,15 +1,15 @@
 {
-  "versionCode": 10108,
-  "versionName": "1.0.108",
+  "versionCode": 10109,
+  "versionName": "1.0.109",
   "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
   "apkUrls": [
     "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.108/QingYing-v1.0.108.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.108.apk"
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.109/QingYing-v1.0.109.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.109.apk"
   ],
-  "size": 6934201,
-  "md5": "7b942ccd545e094c9badba67e8835183",
-  "changelog": "消息跳转补全（视频/动态/直播/专栏）；表情库扩至516个；DASH 1080P离线下载；设置迁移框架；播放倍速统一；表情磁盘缓存；动态直播卡片；搜索页默认显示热搜",
+  "size": 6635655,
+  "md5": "564f518f841b6bfae22bc602f44cdc11",
+  "changelog": "图片查看器改进：点开图片后按返回键可关闭图片，右上角新增圆形叉号按钮可一键关闭",
   "forceUpdate": false,
   "minSupported": 10000
 }

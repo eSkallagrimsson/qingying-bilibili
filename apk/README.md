@@ -1,16 +1,16 @@
-# 轻映 v1.0.108
+# 轻映 v1.0.109
 
 一个自用的哔哩哔哩 Android 第三方客户端。
 
 ## 下载
 
-**安装包**：[`QingYing-v1.0.108.apk`](QingYing-v1.0.108.apk)
+**安装包**：[`QingYing-v1.0.109.apk`](QingYing-v1.0.109.apk)
 
 | 项目 | 值 |
 |---|---|
-| 版本 | 1.0.108 |
-| 大小 | 6,934,201 字节（6.5 MB） |
-| MD5 | `7b942ccd545e094c9badba67e8835183` |
+| 版本 | 1.0.109 |
+| 大小 | 6,635,655 字节（6.5 MB） |
+| MD5 | `564f518f841b6bfae22bc602f44cdc11` |
 | 最低系统 | Android 7.0（API 24） |
 | 目标系统 | Android 14（API 34） |
 
@@ -20,17 +20,17 @@
 
 ```bash
 # Linux / macOS
-md5sum QingYing-v1.0.108.apk
+md5sum QingYing-v1.0.109.apk
 
 # Windows PowerShell
-Get-FileHash QingYing-v1.0.108.apk -Algorithm MD5
+Get-FileHash QingYing-v1.0.109.apk -Algorithm MD5
 ```
 
-应输出 `7b942ccd545e094c9badba67e8835183`。
+应输出 `564f518f841b6bfae22bc602f44cdc11`。
 
 ## 本次更新
 
-- 消息跳转补全（视频/动态/直播/专栏）；表情库扩至516个；DASH 1080P离线下载；设置迁移框架；播放倍速统一；表情磁盘缓存；动态直播卡片；搜索页默认显示热搜
+- 图片查看器改进：点开图片后按返回键可关闭图片，右上角新增圆形叉号按钮可一键关闭
 
 ## 安装
 
