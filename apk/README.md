@@ -1,16 +1,16 @@
-# 轻映 v1.0.113
+# 轻映 v1.0.114
 
 一个自用的哔哩哔哩 Android 第三方客户端。
 
 ## 下载
 
-**安装包**：[`QingYing-v1.0.113.apk`](QingYing-v1.0.113.apk)
+**安装包**：[`QingYing-v1.0.114.apk`](QingYing-v1.0.114.apk)
 
 | 项目 | 值 |
 |---|---|
-| 版本 | 1.0.113 |
-| 大小 | 6,638,411 字节（6.5 MB） |
-| MD5 | `1377b894cbe151f139e1b0f38d39f630` |
+| 版本 | 1.0.114 |
+| 大小 | 6,647,475 字节（6.5 MB） |
+| MD5 | `4a6a54ef3663c38e90069fc0fceed52b` |
 | 最低系统 | Android 7.0（API 24） |
 | 目标系统 | Android 14（API 34） |
 
@@ -20,17 +20,17 @@
 
 ```bash
 # Linux / macOS
-md5sum QingYing-v1.0.113.apk
+md5sum QingYing-v1.0.114.apk
 
 # Windows PowerShell
-Get-FileHash QingYing-v1.0.113.apk -Algorithm MD5
+Get-FileHash QingYing-v1.0.114.apk -Algorithm MD5
 ```
 
-应输出 `1377b894cbe151f139e1b0f38d39f630`。
+应输出 `4a6a54ef3663c38e90069fc0fceed52b`。
 
 ## 本次更新
 
-- 修弹幕播完后糊在画面上（播完立即清空，重播/拖进度自动恢复）；合集横滑栏自动对准正在播的那一集并显示粉色高亮；合集页改为显示视频上传日期
+- 推荐/相关视频按浏览习惯重排并打散同质内容；关注页下滑自动加载；搜索按相关度与时间排序并显示多久之前，严格/宽松匹配修复；推荐页下拉刷新与详情页左右滑手感优化
 
 ## 安装
 
