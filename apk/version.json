@@ -1,15 +1,15 @@
 {
-  "versionCode": 10109,
-  "versionName": "1.0.109",
+  "versionCode": 10113,
+  "versionName": "1.0.113",
   "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
   "apkUrls": [
     "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.109/QingYing-v1.0.109.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.109.apk"
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.113/QingYing-v1.0.113.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.113.apk"
   ],
-  "size": 6635655,
-  "md5": "564f518f841b6bfae22bc602f44cdc11",
-  "changelog": "图片查看器改进：点开图片后按返回键可关闭图片，右上角新增圆形叉号按钮可一键关闭",
+  "size": 6638411,
+  "md5": "1377b894cbe151f139e1b0f38d39f630",
+  "changelog": "修弹幕播完后糊在画面上（播完立即清空，重播/拖进度自动恢复）；合集横滑栏自动对准正在播的那一集并显示粉色高亮；合集页改为显示视频上传日期",
   "forceUpdate": false,
   "minSupported": 10000
 }

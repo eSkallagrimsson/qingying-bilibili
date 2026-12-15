@@ -1,16 +1,16 @@
-# 轻映 v1.0.109
+# 轻映 v1.0.113
 
 一个自用的哔哩哔哩 Android 第三方客户端。
 
 ## 下载
 
-**安装包**：[`QingYing-v1.0.109.apk`](QingYing-v1.0.109.apk)
+**安装包**：[`QingYing-v1.0.113.apk`](QingYing-v1.0.113.apk)
 
 | 项目 | 值 |
 |---|---|
-| 版本 | 1.0.109 |
-| 大小 | 6,635,655 字节（6.5 MB） |
-| MD5 | `564f518f841b6bfae22bc602f44cdc11` |
+| 版本 | 1.0.113 |
+| 大小 | 6,638,411 字节（6.5 MB） |
+| MD5 | `1377b894cbe151f139e1b0f38d39f630` |
 | 最低系统 | Android 7.0（API 24） |
 | 目标系统 | Android 14（API 34） |
 
@@ -20,17 +20,17 @@
 
 ```bash
 # Linux / macOS
-md5sum QingYing-v1.0.109.apk
+md5sum QingYing-v1.0.113.apk
 
 # Windows PowerShell
-Get-FileHash QingYing-v1.0.109.apk -Algorithm MD5
+Get-FileHash QingYing-v1.0.113.apk -Algorithm MD5
 ```
 
-应输出 `564f518f841b6bfae22bc602f44cdc11`。
+应输出 `1377b894cbe151f139e1b0f38d39f630`。
 
 ## 本次更新
 
-- 图片查看器改进：点开图片后按返回键可关闭图片，右上角新增圆形叉号按钮可一键关闭
+- 修弹幕播完后糊在画面上（播完立即清空，重播/拖进度自动恢复）；合集横滑栏自动对准正在播的那一集并显示粉色高亮；合集页改为显示视频上传日期
 
 ## 安装
 
