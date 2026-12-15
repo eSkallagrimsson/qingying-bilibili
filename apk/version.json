@@ -1,15 +1,15 @@
 {
-  "versionCode": 10114,
-  "versionName": "1.0.114",
+  "versionCode": 10116,
+  "versionName": "1.0.116",
   "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
   "apkUrls": [
     "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.114/QingYing-v1.0.114.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.114.apk"
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.116/QingYing-v1.0.116.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.116.apk"
   ],
-  "size": 6647475,
-  "md5": "4a6a54ef3663c38e90069fc0fceed52b",
-  "changelog": "推荐/相关视频按浏览习惯重排并打散同质内容；关注页下滑自动加载；搜索按相关度与时间排序并显示多久之前，严格/宽松匹配修复；推荐页下拉刷新与详情页左右滑手感优化",
+  "size": 6785344,
+  "md5": "26a016bbbdcf1cc4e31876d6e5c67564",
+  "changelog": "整体美术升级（悬浮胶囊底栏、轻卡片、毛玻璃顶栏、弹性微交互）；全屏播放整屏上下滑调音量（左边缘调亮度）；修复搜索页上拉加载更多失效；修复样式变量与快捷面板排版",
   "forceUpdate": false,
   "minSupported": 10000
 }
