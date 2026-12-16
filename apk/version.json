@@ -1,15 +1,15 @@
 {
-  "versionCode": 10120,
-  "versionName": "1.0.120",
+  "versionCode": 10121,
+  "versionName": "1.0.121",
   "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
   "apkUrls": [
     "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.120/QingYing-v1.0.120.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.120.apk"
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.121/QingYing-v1.0.121.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.121.apk"
   ],
-  "size": 6668903,
-  "md5": "4dce05a442ba0982c7a4164954baca56",
-  "changelog": "弹幕体验补齐：发送可选位置颜色表情；正则屏蔽词；按用户MID屏蔽弹幕",
+  "size": 6869214,
+  "md5": "8f2598932edb7bd02d9f98d4c27f8f01",
+  "changelog": "修收藏夹列表v3接口404回落v2",
   "forceUpdate": false,
   "minSupported": 10000
 }

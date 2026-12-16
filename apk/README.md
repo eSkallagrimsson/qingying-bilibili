@@ -1,16 +1,16 @@
-# 轻映 v1.0.120
+# 轻映 v1.0.121
 
 一个自用的哔哩哔哩 Android 第三方客户端。
 
 ## 下载
 
-**安装包**：[`QingYing-v1.0.120.apk`](QingYing-v1.0.120.apk)
+**安装包**：[`QingYing-v1.0.121.apk`](QingYing-v1.0.121.apk)
 
 | 项目 | 值 |
 |---|---|
-| 版本 | 1.0.120 |
-| 大小 | 6,668,903 字节（6.5 MB） |
-| MD5 | `4dce05a442ba0982c7a4164954baca56` |
+| 版本 | 1.0.121 |
+| 大小 | 6,869,214 字节（6.5 MB） |
+| MD5 | `8f2598932edb7bd02d9f98d4c27f8f01` |
 | 最低系统 | Android 7.0（API 24） |
 | 目标系统 | Android 14（API 34） |
 
@@ -20,17 +20,17 @@
 
 ```bash
 # Linux / macOS
-md5sum QingYing-v1.0.120.apk
+md5sum QingYing-v1.0.121.apk
 
 # Windows PowerShell
-Get-FileHash QingYing-v1.0.120.apk -Algorithm MD5
+Get-FileHash QingYing-v1.0.121.apk -Algorithm MD5
 ```
 
-应输出 `4dce05a442ba0982c7a4164954baca56`。
+应输出 `8f2598932edb7bd02d9f98d4c27f8f01`。
 
 ## 本次更新
 
-- 弹幕体验补齐：发送可选位置颜色表情；正则屏蔽词；按用户MID屏蔽弹幕
+- 修收藏夹列表v3接口404回落v2
 
 ## 安装
 
