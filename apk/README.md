@@ -1,16 +1,16 @@
-# 轻映 v1.0.116
+# 轻映 v1.0.117
 
 一个自用的哔哩哔哩 Android 第三方客户端。
 
 ## 下载
 
-**安装包**：[`QingYing-v1.0.116.apk`](QingYing-v1.0.116.apk)
+**安装包**：[`QingYing-v1.0.117.apk`](QingYing-v1.0.117.apk)
 
 | 项目 | 值 |
 |---|---|
-| 版本 | 1.0.116 |
-| 大小 | 6,785,344 字节（6.5 MB） |
-| MD5 | `26a016bbbdcf1cc4e31876d6e5c67564` |
+| 版本 | 1.0.117 |
+| 大小 | 6,656,607 字节（6.5 MB） |
+| MD5 | `4b20e2f636fbde204e245d14de32589a` |
 | 最低系统 | Android 7.0（API 24） |
 | 目标系统 | Android 14（API 34） |
 
@@ -20,17 +20,17 @@
 
 ```bash
 # Linux / macOS
-md5sum QingYing-v1.0.116.apk
+md5sum QingYing-v1.0.117.apk
 
 # Windows PowerShell
-Get-FileHash QingYing-v1.0.116.apk -Algorithm MD5
+Get-FileHash QingYing-v1.0.117.apk -Algorithm MD5
 ```
 
-应输出 `26a016bbbdcf1cc4e31876d6e5c67564`。
+应输出 `4b20e2f636fbde204e245d14de32589a`。
 
 ## 本次更新
 
-- 整体美术升级（悬浮胶囊底栏、轻卡片、毛玻璃顶栏、弹性微交互）；全屏播放整屏上下滑调音量（左边缘调亮度）；修复搜索页上拉加载更多失效；修复样式变量与快捷面板排版
+- 播放器按钮去掉边框只保留图标；修复播放几秒后自动停止；修复详情页关联视频区下拉误触发刷新
 
 ## 安装
 

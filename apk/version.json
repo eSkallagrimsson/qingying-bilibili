@@ -1,15 +1,15 @@
 {
-  "versionCode": 10116,
-  "versionName": "1.0.116",
+  "versionCode": 10117,
+  "versionName": "1.0.117",
   "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
   "apkUrls": [
     "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.116/QingYing-v1.0.116.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.116.apk"
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.117/QingYing-v1.0.117.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.117.apk"
   ],
-  "size": 6785344,
-  "md5": "26a016bbbdcf1cc4e31876d6e5c67564",
-  "changelog": "整体美术升级（悬浮胶囊底栏、轻卡片、毛玻璃顶栏、弹性微交互）；全屏播放整屏上下滑调音量（左边缘调亮度）；修复搜索页上拉加载更多失效；修复样式变量与快捷面板排版",
+  "size": 6656607,
+  "md5": "4b20e2f636fbde204e245d14de32589a",
+  "changelog": "播放器按钮去掉边框只保留图标；修复播放几秒后自动停止；修复详情页关联视频区下拉误触发刷新",
   "forceUpdate": false,
   "minSupported": 10000
 }
