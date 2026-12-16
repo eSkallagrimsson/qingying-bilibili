@@ -1,15 +1,15 @@
 {
-  "versionCode": 10117,
-  "versionName": "1.0.117",
+  "versionCode": 10118,
+  "versionName": "1.0.118",
   "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
   "apkUrls": [
     "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.117/QingYing-v1.0.117.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.117.apk"
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.118/QingYing-v1.0.118.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.118.apk"
   ],
-  "size": 6656607,
-  "md5": "4b20e2f636fbde204e245d14de32589a",
-  "changelog": "播放器按钮去掉边框只保留图标；修复播放几秒后自动停止；修复详情页关联视频区下拉误触发刷新",
+  "size": 6843516,
+  "md5": "04437765a543ec2499548666762b74ba",
+  "changelog": "锁屏/通知栏媒体控制；系统分享面板打开视频",
   "forceUpdate": false,
   "minSupported": 10000
 }
