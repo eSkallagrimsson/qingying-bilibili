@@ -9,7 +9,7 @@
   ],
   "size": 6869214,
   "md5": "8f2598932edb7bd02d9f98d4c27f8f01",
-  "changelog": "修收藏夹列表v3接口404回落v2",
+  "changelog": "收藏管理：新建重命名删除夹、批量移动删除视频、收藏选文件夹；关注粉丝列表页",
   "forceUpdate": false,
   "minSupported": 10000
 }
