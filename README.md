@@ -4,15 +4,15 @@
 
 > A lightweight, low-permission, ad-free third-party bilibili client for Android.
 
-![Version](https://img.shields.io/badge/version-1.1.6-ff4d8d)
+![Version](https://img.shields.io/badge/version-1.1.7-ff4d8d)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-3ddc84)
 ![APK](https://img.shields.io/badge/APK-6.6%20MB-4c8bf5)
 ![License](https://img.shields.io/badge/license-MIT%20%2B%20terms-lightgrey)
 
-[**下载 v1.1.6 APK**](apk/QingYing-v1.1.6.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
+[**下载 v1.1.7 APK**](apk/QingYing-v1.1.7.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
 
-**当前版本**：v1.1.6（versionCode 11006）  
-**安装包**：[`apk/QingYing-v1.1.6.apk`](apk/QingYing-v1.1.6.apk)（6,908,159 字节）  
+**当前版本**：v1.1.7（versionCode 11007）  
+**安装包**：[`apk/QingYing-v1.1.7.apk`](apk/QingYing-v1.1.7.apk)（6,922,002 字节）  
 **系统要求**：Android 7.0（API 24）及以上
 
 ---
@@ -111,24 +111,24 @@
 
 ## 安装
 
-1. 下载 [`apk/QingYing-v1.1.6.apk`](apk/QingYing-v1.1.6.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
+1. 下载 [`apk/QingYing-v1.1.7.apk`](apk/QingYing-v1.1.7.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
 2. 允许「安装未知来源应用」
 3. 安装后打开，可不登录先浏览；需要关注、弹幕、收藏等功能时再登录
 
 **校验信息**
 
 ```
-版本: 1.1.6（versionCode 11006）
-大小: 6,908,159 字节
-MD5: 25d4e96edfe8f81247de233bd9f01c13
-SHA-256: 3da89fe5ee3a03cb10be0a1f779fe1fd379b018e9c5f0332f5be41d60813450d
+版本: 1.1.7（versionCode 11007）
+大小: 6,922,002 字节
+MD5: 67e2e1d99feffa4d832f0085e6f29b1a
+SHA-256: e8b5fcde25aad7e96ebfada79aad4bdf279af089f56f1ffaa65dfffd6aa9d1e0
 ```
 
 Windows PowerShell 校验：
 
 ```powershell
-Get-FileHash .\QingYing-v1.1.6.apk -Algorithm MD5
-Get-FileHash .\QingYing-v1.1.6.apk -Algorithm SHA256
+Get-FileHash .\QingYing-v1.1.7.apk -Algorithm MD5
+Get-FileHash .\QingYing-v1.1.7.apk -Algorithm SHA256
 ```
 
 ## 登录与数据说明
@@ -178,8 +178,15 @@ Get-FileHash .\QingYing-v1.1.6.apk -Algorithm SHA256
 
 ## 更新日志
 
-### v1.1.6（当前）
-1. 不感兴趣提示改为与拉黑同款胶囊样式（明确提示：撤销仅恢复最近1条，并显示共几条已隐藏）
+### v1.1.7（当前）
+
+- 统一线性图标系统，底部中间快捷入口降为中性按钮，右上更多入口更明确
+- 详情页拉黑迁入右上「更多」，动作行只保留正向操作
+- 长按面板加入首次提示、触感反馈与拉黑撤销
+- 设置页压缩高度，二级页隐藏底栏；新增浅色/深色/跟随系统主题
+- 首页频道栏右侧渐隐、选中项居中；提升卡片元数据对比与窄屏省略
+- 播放器设置面板改为分段选择，并加大控制层热区
+- 弹幕开关改为中性图标；发送按钮仅在输入内容后启用
 
 ### v1.1.6
 
