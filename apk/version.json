@@ -1,4 +1,4 @@
-﻿{
+{
   "versionCode": 11004,
   "versionName": "1.1.4",
   "apkUrl": "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.4/QingYing-v1.1.4.apk",
@@ -7,8 +7,8 @@
     "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.4/QingYing-v1.1.4.apk",
     "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.1.4.apk"
   ],
-  "size": 6698211,
-  "md5": "0c4f347d9c4c81a0f0ec738c5a6f8887",
+  "size": 6845185,
+  "md5": "40bc9caa26a0a668db32dec04fc89bac",
   "changelog": "1. 在线更新改为三源并行，自动取最高版本\n2. 清单增加格式校验与缓存穿透，旧源不再拖住更新\n3. 更新包下载源改为 GitHub Release + gh-proxy + jsDelivr\n4. 自动连播、片尾倒计时等 1.1.2 改进一并包含",
   "forceUpdate": false,
   "minSupported": 10000

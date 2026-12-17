@@ -11,9 +11,9 @@
 | 项目 | 值 |
 |---|---|
 | 版本 | 1.1.4（versionCode 11004） |
-| 大小 | 6,698,211 字节（约 6.6 MB） |
-| MD5 | `0c4f347d9c4c81a0f0ec738c5a6f8887` |
-| SHA-256 | `a81e2fa84f95c4aaf6e85bba05e4b991fc0036d376de5ad7bed6b607a952036d` |
+| 大小 | 6,845,185 字节（约 6.6 MB） |
+| MD5 | `40bc9caa26a0a668db32dec04fc89bac` |
+| SHA-256 | `bfc5c5f8f261b6b140ab856131280e6f31e3056200722134020ec24ed6afef05` |
 | 最低系统 | Android 7.0（API 24） |
 | 目标系统 | Android 14（API 34） |
 | 包名 | `com.qingying.app` |

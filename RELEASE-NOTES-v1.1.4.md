@@ -2,9 +2,9 @@
 
 **版本号**：1.1.4（versionCode 11004）  
 **安装包**：`QingYing-v1.1.4.apk`  
-**大小**：6,698,211 字节  
-**MD5**：`0c4f347d9c4c81a0f0ec738c5a6f8887`  
-**SHA-256**：`a81e2fa84f95c4aaf6e85bba05e4b991fc0036d376de5ad7bed6b607a952036d`
+**大小**：6,845,185 字节  
+**MD5**：`40bc9caa26a0a668db32dec04fc89bac`  
+**SHA-256**：`bfc5c5f8f261b6b140ab856131280e6f31e3056200722134020ec24ed6afef05`
 
 ---
 
