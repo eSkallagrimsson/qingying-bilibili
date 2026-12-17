@@ -12,7 +12,7 @@
 [**下载 v1.1.6 APK**](apk/QingYing-v1.1.6.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
 
 **当前版本**：v1.1.6（versionCode 11006）  
-**安装包**：[`apk/QingYing-v1.1.6.apk`](apk/QingYing-v1.1.6.apk)（6,907,965 字节）  
+**安装包**：[`apk/QingYing-v1.1.6.apk`](apk/QingYing-v1.1.6.apk)（6,908,159 字节）  
 **系统要求**：Android 7.0（API 24）及以上
 
 ---
@@ -119,8 +119,8 @@
 
 ```
 版本: 1.1.6（versionCode 11006）
-大小: 6,907,965 字节
-MD5: 0400435fd272f7ba776ab220c51c98d2
+大小: 6,908,159 字节
+MD5: 25d4e96edfe8f81247de233bd9f01c13
 SHA-256: 3da89fe5ee3a03cb10be0a1f779fe1fd379b018e9c5f0332f5be41d60813450d
 ```
 
@@ -179,6 +179,9 @@ Get-FileHash .\QingYing-v1.1.6.apk -Algorithm SHA256
 ## 更新日志
 
 ### v1.1.6（当前）
+1. 不感兴趣提示改为与拉黑同款胶囊样式（明确提示：撤销仅恢复最近1条，并显示共几条已隐藏）
+
+### v1.1.6
 
 - 视频封面不再显示「不感兴趣」和「拉黑 UP 主」按钮，改为长按视频卡片后选择
 - 长按面板提供不感兴趣（可撤销）与拉黑 UP 主，并阻止长按误选文字
