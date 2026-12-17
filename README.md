@@ -4,15 +4,15 @@
 
 > A lightweight, low-permission, ad-free third-party bilibili client for Android.
 
-![Version](https://img.shields.io/badge/version-1.1.1-ff4d8d)
+![Version](https://img.shields.io/badge/version-1.1.2-ff4d8d)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-3ddc84)
 ![APK](https://img.shields.io/badge/APK-6.6%20MB-4c8bf5)
 ![License](https://img.shields.io/badge/license-MIT%20%2B%20terms-lightgrey)
 
-[**下载 v1.1.1 APK**](apk/QingYing-v1.1.1.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
+[**下载 v1.1.2 APK**](apk/QingYing-v1.1.2.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
 
-**当前版本**：v1.1.1（versionCode 11001）  
-**安装包**：[`apk/QingYing-v1.1.1.apk`](apk/QingYing-v1.1.1.apk)（6,896,950 字节）  
+**当前版本**：v1.1.2（versionCode 11002）  
+**安装包**：[`apk/QingYing-v1.1.2.apk`](apk/QingYing-v1.1.2.apk)（6,844,071 字节）  
 **系统要求**：Android 7.0（API 24）及以上
 
 ---
@@ -33,6 +33,9 @@
 |---|---|
 | <img src="docs/screenshots/player-menu.jpg" width="300" alt="轻映播放器更多设置"> | <img src="docs/screenshots/settings.jpg" width="300" alt="轻映设置"> |
 
+<img src="docs/screenshots/autonext.jpg" width="620" alt="轻映自动连播倒计时">  
+*片尾自动连播：5 秒倒计时，可取消或立即播放*
+
 ## 为什么是轻映
 
 - **小**：APK 约 6.6 MB，安装快，占用低，老手机也能跑。
@@ -47,7 +50,9 @@
 ### 播放
 - 原生播放内核（ExoPlayer / media3），支持 DASH 1080P 音视频分离流
 - 全屏手势：左侧上下滑调亮度、右侧调音量、横向滑动快进快退、长按 2x
-- 倍速记忆、清晰度记忆、续播、合集连播
+- 倍速记忆、清晰度记忆、续播
+- **自动连播**：多 P 视频自动播下一 P、合集自动播下一集、没有下一集时自动播相关推荐（可单独关闭）
+- **片尾倒计时**：播完显示 5 秒「即将播放」面板，可取消或立即播放，并预加载下一条详情
 - 点播与直播画中画，支持后台播放
 - 1.1.0 起新增播放器 `⋯` 菜单：锁定屏幕、适应/填充/16:9/4:3 画面比例、15/30/60 分钟定时关闭
 - 弹幕透明度、字号、速度、显示区域、防挡字幕、关键词/正则屏蔽、表情发送
@@ -102,24 +107,24 @@
 
 ## 安装
 
-1. 下载 [`apk/QingYing-v1.1.1.apk`](apk/QingYing-v1.1.1.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
+1. 下载 [`apk/QingYing-v1.1.2.apk`](apk/QingYing-v1.1.2.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
 2. 允许「安装未知来源应用」
 3. 安装后打开，可不登录先浏览；需要关注、弹幕、收藏等功能时再登录
 
 **校验信息**
 
 ```
-版本: 1.1.1（versionCode 11001）
-大小: 6,896,950 字节
-MD5: 47bd2b80e6f2f40236922155681e6efb
-SHA-256: ace3fbd62a199918398b2d1725fb3e93358429ff065678870bfe73d914d8f14c
+版本: 1.1.2（versionCode 11002）
+大小: 6,844,071 字节
+MD5: 672e9b75f18bc3fd38c66d9b76e29882
+SHA-256: ef8694b9cd95b77532b19bf1af658a6287336242fe214a3a8e447720cd06f579
 ```
 
 Windows PowerShell 校验：
 
 ```powershell
-Get-FileHash .\QingYing-v1.1.1.apk -Algorithm MD5
-Get-FileHash .\QingYing-v1.1.1.apk -Algorithm SHA256
+Get-FileHash .\QingYing-v1.1.2.apk -Algorithm MD5
+Get-FileHash .\QingYing-v1.1.2.apk -Algorithm SHA256
 ```
 
 ## 登录与数据说明
@@ -169,7 +174,15 @@ Get-FileHash .\QingYing-v1.1.1.apk -Algorithm SHA256
 
 ## 更新日志
 
-### v1.1.1（当前）
+### v1.1.2（当前）
+
+- 自动连播升级：多 P 视频自动播下一 P、合集自动播下一集、没有下一集时自动播相关推荐
+- 播完显示 5 秒「即将播放」倒计时面板，可取消或立即播放
+- 提前预加载下一条视频详情，切集切换更快
+- 设置新增「连播相关推荐」开关
+- 修复自动连播失败后状态残留
+
+### v1.1.1
 
 - 播放器 `⋯` 更多菜单改为深色底部面板，锁定/画面比例/定时关闭状态一目了然
 - 首页「不感兴趣」改成封面小图标，隐藏后底部出现撤销条

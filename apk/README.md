@@ -1,19 +1,19 @@
-# 轻映 v1.1.1
+# 轻映 v1.1.2
 
-约 6.6 MB 的轻量哔哩哔哩第三方 Android 客户端：低权限、无广告、无追踪，带自动空降和本机隐私管理。
+约 6.6 MB 的轻量哔哩哔哩第三方 Android 客户端：低权限、无广告、无追踪，带自动空降、自动连播和本机隐私管理。
 
 ## 下载
 
-**安装包**：[`QingYing-v1.1.1.apk`](QingYing-v1.1.1.apk)
+**安装包**：[`QingYing-v1.1.2.apk`](QingYing-v1.1.2.apk)
 
 也可从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取最新版本。
 
 | 项目 | 值 |
 |---|---|
-| 版本 | 1.1.1（versionCode 11001） |
-| 大小 | 6,896,950 字节（约 6.6 MB） |
-| MD5 | `47bd2b80e6f2f40236922155681e6efb` |
-| SHA-256 | `ace3fbd62a199918398b2d1725fb3e93358429ff065678870bfe73d914d8f14c` |
+| 版本 | 1.1.2（versionCode 11002） |
+| 大小 | 6,844,071 字节（约 6.6 MB） |
+| MD5 | `672e9b75f18bc3fd38c66d9b76e29882` |
+| SHA-256 | `ef8694b9cd95b77532b19bf1af658a6287336242fe214a3a8e447720cd06f579` |
 | 最低系统 | Android 7.0（API 24） |
 | 目标系统 | Android 14（API 34） |
 | 包名 | `com.qingying.app` |
@@ -24,26 +24,23 @@
 
 ```powershell
 # Windows PowerShell
-Get-FileHash .\QingYing-v1.1.1.apk -Algorithm MD5
-Get-FileHash .\QingYing-v1.1.1.apk -Algorithm SHA256
+Get-FileHash .\QingYing-v1.1.2.apk -Algorithm MD5
+Get-FileHash .\QingYing-v1.1.2.apk -Algorithm SHA256
 ```
 
 ```bash
 # Linux / macOS
-md5sum QingYing-v1.1.1.apk
-sha256sum QingYing-v1.1.1.apk
+md5sum QingYing-v1.1.2.apk
+sha256sum QingYing-v1.1.2.apk
 ```
 
 ## 本次更新
 
-1. 播放器 `⋯` 更多菜单改为深色底部面板
-2. 不感兴趣按钮缩小，隐藏后支持撤销
-3. 二级页隐藏全局搜索栏，改为返回 + 标题
-4. 输入框聚焦、键盘弹出时隐藏底部导航
-5. 弹幕关闭时同步隐藏输入条
-6. 详情页播放提示可手动关闭
-7. 离线缓存新增仅 Wi-Fi 下载、剩余空间显示与删除二次确认
-8. 画中画释放方向锁
+1. 自动连播升级：多 P 下一 P、合集下一集、相关推荐兜底
+2. 片尾新增 5 秒倒计时面板，可取消或立即播放
+3. 提前预加载下一条视频详情，切集更快
+4. 设置新增「连播相关推荐」开关
+5. 修复自动连播失败后的状态残留
 
 ## 安装
 
