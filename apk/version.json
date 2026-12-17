@@ -1,15 +1,15 @@
 {
-  "versionCode": 10123,
-  "versionName": "1.0.123",
+  "versionCode": 10124,
+  "versionName": "1.0.124",
   "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
   "apkUrls": [
     "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.123/QingYing-v1.0.123.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.123.apk"
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.124/QingYing-v1.0.124.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.124.apk"
   ],
-  "size": 6675787,
-  "md5": "6558088db0e1ebee8d85807d74562ea4",
-  "changelog": "1. 全屏播放底部弹幕发送条改为常驻，不再随控制条自动隐藏\n2. 弹幕颜色按钮重新设计：与其他工具按钮风格统一，选色改为圆形色板卡片并带选中打勾",
+  "size": 6812759,
+  "md5": "6762e37ed102ea65d843cf69b0ef27f0",
+  "changelog": "1. 全屏播放底部弹幕条改回与顶栏、进度条同步显隐（点画面一起出现，3.5 秒后或再点一下一起收起）\n2. 正在输入弹幕或输入框里有未发送文字时控制条不自动收起，发送完成或收起键盘后重新计时",
   "forceUpdate": false,
   "minSupported": 10000
 }
