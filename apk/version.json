@@ -1,15 +1,15 @@
 {
-  "versionCode": 11005,
-  "versionName": "1.1.5",
-  "apkUrl": "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.5/QingYing-v1.1.5.apk",
-  "apkUrls": [
-    "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.5/QingYing-v1.1.5.apk",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.5/QingYing-v1.1.5.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.1.5.apk"
-  ],
-  "size": 6698439,
-  "md5": "664710c93eb6299a78ba0eeff09377d2",
-  "changelog": "1. 更新下载前测速改为 64KB 小样本，整体最多等 3 秒\n2. 测速期间显示「正在选择最快镜像…」，不再像卡住\n3. 三源并行取最高版本、清单校验与 BOM 容错\n4. 多源下载保留 4 段并发、断点续传、MD5 校验",
-  "forceUpdate": false,
-  "minSupported": 10000
+    "versionCode":  11006,
+    "versionName":  "1.1.6",
+    "apkUrl":  "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.6/QingYing-v1.1.6.apk",
+    "apkUrls":  [
+                    "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.6/QingYing-v1.1.6.apk",
+                    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.6/QingYing-v1.1.6.apk",
+                    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.1.6.apk"
+                ],
+    "size":  6907965,
+    "md5":  "0400435fd272f7ba776ab220c51c98d2",
+    "changelog":  "1. 视频封面不再显示「不感兴趣」和「拉黑 UP 主」按钮，改为长按视频卡片后选择\n2. 长按面板提供不感兴趣（可撤销）与拉黑 UP 主，并阻止长按误选文字\n3. 视频卡片、排行榜卡片和 UP 空间投稿卡片统一支持长按操作\n4. 更新清单格式继续保持对旧版客户端的兼容",
+    "forceUpdate":  false,
+    "minSupported":  10000
 }
