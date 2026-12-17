@@ -4,15 +4,15 @@
 
 > A lightweight, low-permission, ad-free third-party bilibili client for Android.
 
-![Version](https://img.shields.io/badge/version-1.1.2-ff4d8d)
+![Version](https://img.shields.io/badge/version-1.1.4-ff4d8d)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-3ddc84)
 ![APK](https://img.shields.io/badge/APK-6.6%20MB-4c8bf5)
 ![License](https://img.shields.io/badge/license-MIT%20%2B%20terms-lightgrey)
 
-[**下载 v1.1.2 APK**](apk/QingYing-v1.1.2.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
+[**下载 v1.1.4 APK**](apk/QingYing-v1.1.4.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
 
-**当前版本**：v1.1.2（versionCode 11002）  
-**安装包**：[`apk/QingYing-v1.1.2.apk`](apk/QingYing-v1.1.2.apk)（6,844,071 字节）  
+**当前版本**：v1.1.4（versionCode 11004）  
+**安装包**：[`apk/QingYing-v1.1.4.apk`](apk/QingYing-v1.1.4.apk)（6,698,211 字节）  
 **系统要求**：Android 7.0（API 24）及以上
 
 ---
@@ -84,7 +84,7 @@
 - 弹幕关闭时输入条一起隐藏
 - 详情页播放提示可关闭并记住
 - 兼容性诊断：检查网络、接口、指纹、播放地址，可复制报告
-- 应用内更新：多镜像测速、断点续传、自动校验
+- **在线更新**：GitHub Raw / gh-proxy / jsDelivr 三源并行，自动取最高版本；下载前测速择优，4 段并发、断点续传、MD5 校验
 - 隐私与数据页面：查看本地数据说明，清空搜索历史、推荐画像与不感兴趣记录
 - 关于与反馈页面：版本信息、检查更新、兼容性诊断与反馈入口
 
@@ -107,24 +107,24 @@
 
 ## 安装
 
-1. 下载 [`apk/QingYing-v1.1.2.apk`](apk/QingYing-v1.1.2.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
+1. 下载 [`apk/QingYing-v1.1.4.apk`](apk/QingYing-v1.1.4.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
 2. 允许「安装未知来源应用」
 3. 安装后打开，可不登录先浏览；需要关注、弹幕、收藏等功能时再登录
 
 **校验信息**
 
 ```
-版本: 1.1.2（versionCode 11002）
-大小: 6,844,071 字节
-MD5: 672e9b75f18bc3fd38c66d9b76e29882
-SHA-256: ef8694b9cd95b77532b19bf1af658a6287336242fe214a3a8e447720cd06f579
+版本: 1.1.4（versionCode 11004）
+大小: 6,698,211 字节
+MD5: 0c4f347d9c4c81a0f0ec738c5a6f8887
+SHA-256: a81e2fa84f95c4aaf6e85bba05e4b991fc0036d376de5ad7bed6b607a952036d
 ```
 
 Windows PowerShell 校验：
 
 ```powershell
-Get-FileHash .\QingYing-v1.1.2.apk -Algorithm MD5
-Get-FileHash .\QingYing-v1.1.2.apk -Algorithm SHA256
+Get-FileHash .\QingYing-v1.1.4.apk -Algorithm MD5
+Get-FileHash .\QingYing-v1.1.4.apk -Algorithm SHA256
 ```
 
 ## 登录与数据说明
@@ -174,7 +174,15 @@ Get-FileHash .\QingYing-v1.1.2.apk -Algorithm SHA256
 
 ## 更新日志
 
-### v1.1.2（当前）
+### v1.1.4（当前）
+
+- 在线更新改为 GitHub Raw / gh-proxy / jsDelivr 三源并行，自动选择 versionCode 最高的合法清单
+- 移除已过期的旧静态更新源，避免旧清单把更新误判为「已是最新」
+- 版本清单增加格式校验、缓存穿透和超时控制
+- 更新包下载改为 GitHub Release 直连 + gh-proxy + jsDelivr，自动测速择优
+- 保留 4 段并发、断点续传和 MD5 校验
+
+### v1.1.2
 
 - 自动连播升级：多 P 视频自动播下一 P、合集自动播下一集、没有下一集时自动播相关推荐
 - 播完显示 5 秒「即将播放」倒计时面板，可取消或立即播放

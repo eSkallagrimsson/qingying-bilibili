@@ -6,8 +6,8 @@
 |---|---|
 | 应用名 | 轻映 |
 | 包名 | `com.qingying.app` |
-| 版本名 | 1.1.2 |
-| 版本号 | 11002 |
+| 版本名 | 1.1.4 |
+| 版本号 | 11004 |
 | 构建类型 | debug 签名（当前沿用既有签名，便于覆盖升级） |
 | minSdk | 24（Android 7.0） |
 | targetSdk | 34（Android 14） |
@@ -36,7 +36,8 @@
 | `api.biliapi.net` | 官方备用接口 |
 | `data.bilibili.com` | 指纹接口（buvid） |
 | `*.bilivideo.com` / `*.hdslb.com` | 视频流与图片 CDN |
-| `wbapp-*.apps.workbuddy.host` | 应用内更新（自有发布地址） |
+| `raw.githubusercontent.com` / `cdn.jsdelivr.net` / `gh-proxy.com` | 版本清单与更新包下载（多源） |
+| `github.com` | GitHub Release 更新包直连 |
 
 **不存在**任何第三方统计、广告、分析类域名。
 
@@ -80,19 +81,22 @@
 
 ## 更新机制
 
-应用内「检查更新」请求：
+应用内「检查更新」并行请求以下版本清单：
 
 ```
-https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/version.json
+https://raw.githubusercontent.com/eSkallagrimsson/qingying-bilibili/main/apk/version.json
+https://gh-proxy.com/https://raw.githubusercontent.com/eSkallagrimsson/qingying-bilibili/main/apk/version.json
+https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/version.json
 ```
 
-返回 JSON 后比对 `versionCode`，有新版本则按 `apkUrls`（多源列表）依次测速择优，支持 HTTP Range 时启用 4 段并发下载与断点续传，下载完成后校验 `md5`，通过后调起系统安装器。
+原生层并行拉取并校验清单格式，取 `versionCode` 最高的合法结果；旧慢源不会阻塞或覆盖新版本。有新版本则按 `apkUrls`（多源列表）测速择优，支持 HTTP Range 时启用 4 段并发下载与断点续传，下载完成后校验 `md5`，通过后调起系统安装器。
 
-`apkUrls` 中的备用源：
+`apkUrls` 中的候选源：
 
 | 地址 | 说明 |
 |---|---|
-| `gh-proxy.com` 代理的 GitHub Releases | GitHub 加速镜像 |
+| GitHub Releases 直连 | 官方发布资产 |
+| `gh-proxy.com` 代理的 GitHub Releases | 国内加速镜像 |
 | `cdn.jsdelivr.net/gh/...` | jsDelivr CDN 镜像 |
 
 任一地址可用即可完成更新。若全部失效，应用内更新会提示失败，但**不影响正常使用**。

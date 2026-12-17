@@ -1,15 +1,15 @@
-{
-  "versionCode": 11002,
-  "versionName": "1.1.2",
-  "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
+﻿{
+  "versionCode": 11004,
+  "versionName": "1.1.4",
+  "apkUrl": "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.4/QingYing-v1.1.4.apk",
   "apkUrls": [
-    "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.2/QingYing-v1.1.2.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.1.2.apk"
+    "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.4/QingYing-v1.1.4.apk",
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.4/QingYing-v1.1.4.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.1.4.apk"
   ],
-  "size": 6844071,
-  "md5": "672e9b75f18bc3fd38c66d9b76e29882",
-  "changelog": "1. 自动连播升级：多P下一P、合集下一集、相关推荐兜底\n2. 片尾新增 5 秒倒计时面板：可取消或立即播放\n3. 提前预加载下一条视频详情，切集更快\n4. 修复自动连播失败后状态残留\n5. 设置新增「连播相关推荐」开关",
+  "size": 6698211,
+  "md5": "0c4f347d9c4c81a0f0ec738c5a6f8887",
+  "changelog": "1. 在线更新改为三源并行，自动取最高版本\n2. 清单增加格式校验与缓存穿透，旧源不再拖住更新\n3. 更新包下载源改为 GitHub Release + gh-proxy + jsDelivr\n4. 自动连播、片尾倒计时等 1.1.2 改进一并包含",
   "forceUpdate": false,
   "minSupported": 10000
 }
