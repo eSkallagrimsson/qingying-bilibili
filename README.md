@@ -1,18 +1,18 @@
 # 轻映
 
-**约 6.6 MB 的轻量哔哩哔哩第三方 Android 客户端：低权限、无广告、无追踪，带自动空降和本机隐私管理。**
+**约 6.8 MB 的轻量哔哩哔哩第三方 Android 客户端：低权限、无广告、无追踪，带自动空降和本机隐私管理。**
 
 > A lightweight, low-permission, ad-free third-party bilibili client for Android.
 
-![Version](https://img.shields.io/badge/version-1.1.7-ff4d8d)
+![Version](https://img.shields.io/badge/version-1.1.8-ff4d8d)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-3ddc84)
-![APK](https://img.shields.io/badge/APK-6.6%20MB-4c8bf5)
+![APK](https://img.shields.io/badge/APK-6.8%20MB-4c8bf5)
 ![License](https://img.shields.io/badge/license-MIT%20%2B%20terms-lightgrey)
 
-[**下载 v1.1.7 APK**](apk/QingYing-v1.1.7.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
+[**下载 v1.1.8 APK**](apk/QingYing-v1.1.8.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
 
-**当前版本**：v1.1.7（versionCode 11007）  
-**安装包**：[`apk/QingYing-v1.1.7.apk`](apk/QingYing-v1.1.7.apk)（6,922,002 字节）  
+**当前版本**：v1.1.8（versionCode 11008）  
+**安装包**：[`apk/QingYing-v1.1.8.apk`](apk/QingYing-v1.1.8.apk)（7,138,216 字节）  
 **系统要求**：Android 7.0（API 24）及以上
 
 ---
@@ -41,7 +41,7 @@
 
 ## 为什么是轻映
 
-- **小**：APK 约 6.6 MB，安装快，占用低，老手机也能跑。
+- **小**：APK 约 6.8 MB，安装快，占用低，老手机也能跑。
 - **权限克制**：只申请网络、播放/前台服务、通知、更新和离线缓存（Android 9 及以下）所需权限，不碰定位、相机、麦克风、通讯录、短信。
 - **没有广告和统计 SDK**：不内置广告、埋点、崩溃上报或推送 SDK。
 - **空降能力**：自定义规则、社区数据源、弹幕识别三路来源；支持导入/导出、边看边打点、跳过提示与撤销。
@@ -111,24 +111,24 @@
 
 ## 安装
 
-1. 下载 [`apk/QingYing-v1.1.7.apk`](apk/QingYing-v1.1.7.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
+1. 下载 [`apk/QingYing-v1.1.8.apk`](apk/QingYing-v1.1.8.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
 2. 允许「安装未知来源应用」
 3. 安装后打开，可不登录先浏览；需要关注、弹幕、收藏等功能时再登录
 
 **校验信息**
 
 ```
-版本: 1.1.7（versionCode 11007）
-大小: 6,922,002 字节
-MD5: 67e2e1d99feffa4d832f0085e6f29b1a
-SHA-256: e8b5fcde25aad7e96ebfada79aad4bdf279af089f56f1ffaa65dfffd6aa9d1e0
+版本: 1.1.8（versionCode 11008）
+大小: 7,138,216 字节
+MD5: dbe3ad23a1d900a8d6d1f00fe9f24659
+SHA-256: ad1f412fccacdf545b1927feafeed13e320f02b49a5e095b8c42a9a75950e4cc
 ```
 
 Windows PowerShell 校验：
 
 ```powershell
-Get-FileHash .\QingYing-v1.1.7.apk -Algorithm MD5
-Get-FileHash .\QingYing-v1.1.7.apk -Algorithm SHA256
+Get-FileHash .\QingYing-v1.1.8.apk -Algorithm MD5
+Get-FileHash .\QingYing-v1.1.8.apk -Algorithm SHA256
 ```
 
 ## 登录与数据说明
@@ -178,7 +178,16 @@ Get-FileHash .\QingYing-v1.1.7.apk -Algorithm SHA256
 
 ## 更新日志
 
-### v1.1.7（当前）
+### v1.1.8（当前）
+
+- 评论点赞、播放器音量/更多/全屏及输入栏按钮改为矢量图标
+- 播放器清晰度、倍速、定时提示改为跟随主题的原生 HUD
+- 原生播放器设置面板跟随浅色/深色主题
+- 点赞、投币、收藏、发送、设置开关加入触感反馈与轻动效
+- 标记广告按钮收回到合适尺寸，文案改为标记广告起点/终点
+- 修复操作提示条固定反色、拉黑重复 Toast
+
+### v1.1.7
 
 - 统一线性图标系统，底部中间快捷入口降为中性按钮，右上更多入口更明确
 - 详情页拉黑迁入右上「更多」，动作行只保留正向操作

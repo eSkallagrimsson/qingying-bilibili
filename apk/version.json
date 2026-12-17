@@ -1,15 +1,15 @@
 {
-  "versionCode": 11007,
-  "versionName": "1.1.7",
-  "apkUrl": "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.7/QingYing-v1.1.7.apk",
+  "versionCode": 11008,
+  "versionName": "1.1.8",
+  "apkUrl": "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.8/QingYing-v1.1.8.apk",
   "apkUrls": [
-    "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.7/QingYing-v1.1.7.apk",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.7/QingYing-v1.1.7.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.1.7.apk"
+    "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.8/QingYing-v1.1.8.apk",
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.8/QingYing-v1.1.8.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.1.8.apk"
   ],
-  "size": 6922002,
-  "md5": "67e2e1d99feffa4d832f0085e6f29b1a",
-  "changelog": "1. 统一线性图标，底部中间快捷入口降权\n2. 详情页拉黑迁入右上更多面板，动作行只保留正向操作\n3. 长按面板加入首次提示、触感反馈与拉黑撤销\n4. 设置页压缩间距，二级页隐藏底栏，新增跟随系统主题\n5. 首页频道栏渐隐与选中项居中，提升元数据对比度\n6. 播放器设置面板改为分段选择，并加大控制层热区\n7. 弹幕开关改为中性图标，发送按钮按输入状态启用",
+  "size": 7138216,
+  "md5": "dbe3ad23a1d900a8d6d1f00fe9f24659",
+  "changelog": "1. 评论点赞、播放器音量/更多/全屏及输入栏按钮改为矢量图标\n2. 播放器清晰度/倍速/定时提示改为跟随主题的原生 HUD\n3. 原生播放器设置面板跟随浅色/深色主题\n4. 点赞、投币、收藏、发送、开关加入触感反馈和轻动效\n5. 标记广告按钮收回到合适尺寸，文案改为标记广告起点/终点\n6. 修复操作提示条固定反色、拉黑重复 Toast",
   "forceUpdate": false,
   "minSupported": 10000
 }
