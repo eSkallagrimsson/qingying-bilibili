@@ -1,19 +1,19 @@
-# 轻映 v1.1.4
+# 轻映 v1.1.5
 
 约 6.6 MB 的轻量哔哩哔哩第三方 Android 客户端：低权限、无广告、无追踪，带自动空降、自动连播和本机隐私管理。
 
 ## 下载
 
-**安装包**：[`QingYing-v1.1.4.apk`](QingYing-v1.1.4.apk)
+**安装包**：[`QingYing-v1.1.5.apk`](QingYing-v1.1.5.apk)
 
 也可从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取最新版本。
 
 | 项目 | 值 |
 |---|---|
-| 版本 | 1.1.4（versionCode 11004） |
-| 大小 | 6,845,185 字节（约 6.6 MB） |
-| MD5 | `40bc9caa26a0a668db32dec04fc89bac` |
-| SHA-256 | `bfc5c5f8f261b6b140ab856131280e6f31e3056200722134020ec24ed6afef05` |
+| 版本 | 1.1.5（versionCode 11005） |
+| 大小 | 6,698,439 字节（约 6.6 MB） |
+| MD5 | `664710c93eb6299a78ba0eeff09377d2` |
+| SHA-256 | `7627d0df76a3a69cb73ffcdd086a6976057f09d20fdded8a76c708794d7acc41` |
 | 最低系统 | Android 7.0（API 24） |
 | 目标系统 | Android 14（API 34） |
 | 包名 | `com.qingying.app` |
@@ -24,23 +24,22 @@
 
 ```powershell
 # Windows PowerShell
-Get-FileHash .\QingYing-v1.1.4.apk -Algorithm MD5
-Get-FileHash .\QingYing-v1.1.4.apk -Algorithm SHA256
+Get-FileHash .\QingYing-v1.1.5.apk -Algorithm MD5
+Get-FileHash .\QingYing-v1.1.5.apk -Algorithm SHA256
 ```
 
 ```bash
 # Linux / macOS
-md5sum QingYing-v1.1.4.apk
-sha256sum QingYing-v1.1.4.apk
+md5sum QingYing-v1.1.5.apk
+sha256sum QingYing-v1.1.5.apk
 ```
 
 ## 本次更新
 
-1. 在线更新改为 GitHub Raw / gh-proxy / jsDelivr 三源并行，自动取最高版本
-2. 移除已过期的旧静态更新源，避免旧清单把更新误判为「已是最新」
-3. 版本清单增加格式校验、缓存穿透与超时控制
-4. 更新包下载源改为 GitHub Release 直连 + gh-proxy + jsDelivr，自动测速择优
-5. 保留 4 段并发、断点续传和 MD5 校验
+1. 更新下载前测速从 256KB 降到 64KB，整体最多等待 3 秒
+2. 测速阶段显示「正在选择最快镜像…」
+3. 三源并行取最高版本、清单 BOM/格式校验
+4. 多源下载保留 4 段并发、断点续传、MD5 校验
 
 ## 安装
 

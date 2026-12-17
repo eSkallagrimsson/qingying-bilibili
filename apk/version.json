@@ -1,15 +1,15 @@
 {
-  "versionCode": 11004,
-  "versionName": "1.1.4",
-  "apkUrl": "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.4/QingYing-v1.1.4.apk",
+  "versionCode": 11005,
+  "versionName": "1.1.5",
+  "apkUrl": "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.5/QingYing-v1.1.5.apk",
   "apkUrls": [
-    "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.4/QingYing-v1.1.4.apk",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.4/QingYing-v1.1.4.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.1.4.apk"
+    "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.5/QingYing-v1.1.5.apk",
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.5/QingYing-v1.1.5.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.1.5.apk"
   ],
-  "size": 6845185,
-  "md5": "40bc9caa26a0a668db32dec04fc89bac",
-  "changelog": "1. 在线更新改为三源并行，自动取最高版本\n2. 清单增加格式校验与缓存穿透，旧源不再拖住更新\n3. 更新包下载源改为 GitHub Release + gh-proxy + jsDelivr\n4. 自动连播、片尾倒计时等 1.1.2 改进一并包含",
+  "size": 6698439,
+  "md5": "664710c93eb6299a78ba0eeff09377d2",
+  "changelog": "1. 更新下载前测速改为 64KB 小样本，整体最多等 3 秒\n2. 测速期间显示「正在选择最快镜像…」，不再像卡住\n3. 三源并行取最高版本、清单校验与 BOM 容错\n4. 多源下载保留 4 段并发、断点续传、MD5 校验",
   "forceUpdate": false,
   "minSupported": 10000
 }
