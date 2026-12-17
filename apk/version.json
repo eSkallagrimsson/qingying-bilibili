@@ -1,15 +1,15 @@
 {
-  "versionCode": 10121,
-  "versionName": "1.0.121",
+  "versionCode": 10122,
+  "versionName": "1.0.122",
   "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
   "apkUrls": [
     "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.121/QingYing-v1.0.121.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.121.apk"
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.122/QingYing-v1.0.122.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.122.apk"
   ],
-  "size": 6869214,
-  "md5": "8f2598932edb7bd02d9f98d4c27f8f01",
-  "changelog": "收藏管理：新建重命名删除夹、批量移动删除视频、收藏选文件夹；关注粉丝列表页",
+  "size": 6674831,
+  "md5": "ca767bcaee6dd4b269f2c015cee0cefc",
+  "changelog": "1. 修复合集自动连播切到下一集后播放器控制按钮消失（横屏全屏下也能接着全屏播放）\n2. 修复搜索 UP 主时 UP 卡片不显示签名、投稿数显示为 0\n3. 修复详情页弹幕发送条的位置/颜色/表情按钮点了没反应，选项改为在弹幕条下方弹出\n4. 全屏播放页连播切集后按返回直接回到详情页",
   "forceUpdate": false,
   "minSupported": 10000
 }
