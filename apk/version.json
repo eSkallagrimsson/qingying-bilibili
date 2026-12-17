@@ -1,15 +1,15 @@
 {
-  "versionCode": 10124,
-  "versionName": "1.0.124",
+  "versionCode": 11001,
+  "versionName": "1.1.1",
   "apkUrl": "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
   "apkUrls": [
     "https://wbapp-zates5fbolwwnelfg6wknn.apps.workbuddy.host/qingying-latest.apk?sharecode=LZGEJ7A4UK",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.0.124/QingYing-v1.0.124.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.0.124.apk"
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.1/QingYing-v1.1.1.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.1.1.apk"
   ],
-  "size": 6812759,
-  "md5": "6762e37ed102ea65d843cf69b0ef27f0",
-  "changelog": "1. 全屏播放底部弹幕条改回与顶栏、进度条同步显隐（点画面一起出现，3.5 秒后或再点一下一起收起）\n2. 正在输入弹幕或输入框里有未发送文字时控制条不自动收起，发送完成或收起键盘后重新计时",
+  "size": 6896950,
+  "md5": "47bd2b80e6f2f40236922155681e6efb",
+  "changelog": "1. 播放器更多菜单改为深色底部面板\n2. 不感兴趣按钮缩小，隐藏后支持撤销\n3. 二级页隐藏全局搜索栏，改为返回+标题\n4. 输入框聚焦/键盘弹出时隐藏底部导航\n5. 弹幕关闭时同步隐藏弹幕输入条\n6. 详情页播放提示可手动关闭\n7. 新增仅 Wi-Fi 下载、离线缓存剩余空间显示、删除二次确认\n8. 进入画中画时释放方向锁",
   "forceUpdate": false,
   "minSupported": 10000
 }

@@ -1,50 +1,63 @@
-# 轻映 v1.0.124
+# 轻映 v1.1.1
 
-一个自用的哔哩哔哩 Android 第三方客户端。
+约 6.6 MB 的轻量哔哩哔哩第三方 Android 客户端：低权限、无广告、无追踪，带自动空降和本机隐私管理。
 
 ## 下载
 
-**安装包**：[`QingYing-v1.0.124.apk`](QingYing-v1.0.124.apk)
+**安装包**：[`QingYing-v1.1.1.apk`](QingYing-v1.1.1.apk)
+
+也可从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取最新版本。
 
 | 项目 | 值 |
 |---|---|
-| 版本 | 1.0.124 |
-| 大小 | 6,812,759 字节（6.5 MB） |
-| MD5 | `6762e37ed102ea65d843cf69b0ef27f0` |
+| 版本 | 1.1.1（versionCode 11001） |
+| 大小 | 6,896,950 字节（约 6.6 MB） |
+| MD5 | `47bd2b80e6f2f40236922155681e6efb` |
+| SHA-256 | `ace3fbd62a199918398b2d1725fb3e93358429ff065678870bfe73d914d8f14c` |
 | 最低系统 | Android 7.0（API 24） |
 | 目标系统 | Android 14（API 34） |
+| 包名 | `com.qingying.app` |
 
 ## 校验
 
-下载后建议核对 MD5：
+下载后建议核对校验值：
+
+```powershell
+# Windows PowerShell
+Get-FileHash .\QingYing-v1.1.1.apk -Algorithm MD5
+Get-FileHash .\QingYing-v1.1.1.apk -Algorithm SHA256
+```
 
 ```bash
 # Linux / macOS
-md5sum QingYing-v1.0.124.apk
-
-# Windows PowerShell
-Get-FileHash QingYing-v1.0.124.apk -Algorithm MD5
+md5sum QingYing-v1.1.1.apk
+sha256sum QingYing-v1.1.1.apk
 ```
-
-应输出 `6762e37ed102ea65d843cf69b0ef27f0`。
 
 ## 本次更新
 
-1. 全屏播放底部弹幕条改回与顶栏、进度条同步显隐（点画面一起出现，3.5 秒后或再点一下一起收起）
-2. 正在输入弹幕或输入框里有未发送文字时控制条不自动收起，发送完成或收起键盘后重新计时
+1. 播放器 `⋯` 更多菜单改为深色底部面板
+2. 不感兴趣按钮缩小，隐藏后支持撤销
+3. 二级页隐藏全局搜索栏，改为返回 + 标题
+4. 输入框聚焦、键盘弹出时隐藏底部导航
+5. 弹幕关闭时同步隐藏输入条
+6. 详情页播放提示可手动关闭
+7. 离线缓存新增仅 Wi-Fi 下载、剩余空间显示与删除二次确认
+8. 画中画释放方向锁
 
 ## 安装
 
 1. 允许「安装未知来源应用」
 2. 安装 APK
-3. 打开后登录哔哩哔哩账号
+3. 打开后可先不登录浏览；需要关注、收藏、弹幕、发送评论时再登录哔哩哔哩账号
 
 ## 注意
 
 - **非官方客户端**，与哔哩哔哩官方无关联
 - 仅供个人学习与技术研究，**禁止商业用途**
-- 存在账号风险，**建议先用小号**
-- 见 [DISCLAIMER.md](../DISCLAIMER.md) 与 [COMPLIANCE.md](../COMPLIANCE.md)
+- 第三方客户端存在账号风险，**建议先用小号**
+- 详见 [DISCLAIMER.md](../DISCLAIMER.md) 与 [COMPLIANCE.md](../COMPLIANCE.md)
+- 权限、组件和网络域名详见 [BUILD-INFO.md](../BUILD-INFO.md)
 
 ---
 
