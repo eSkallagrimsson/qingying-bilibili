@@ -4,15 +4,15 @@
 
 > A lightweight, low-permission, ad-free third-party bilibili client for Android.
 
-![Version](https://img.shields.io/badge/version-1.1.10-ff4d8d)
+![Version](https://img.shields.io/badge/version-1.1.11-ff4d8d)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-3ddc84)
 ![APK](https://img.shields.io/badge/APK-6.8%20MB-4c8bf5)
 ![License](https://img.shields.io/badge/license-MIT%20%2B%20terms-lightgrey)
 
-[**下载 v1.1.10 APK**](apk/QingYing-v1.1.10.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
+[**下载 v1.1.11 APK**](apk/QingYing-v1.1.11.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
 
-**当前版本**：v1.1.10（versionCode 11010）  
-**安装包**：[`apk/QingYing-v1.1.10.apk`](apk/QingYing-v1.1.10.apk)（7,120,553 字节）  
+**当前版本**：v1.1.11（versionCode 11011）  
+**安装包**：[`apk/QingYing-v1.1.11.apk`](apk/QingYing-v1.1.11.apk)（6,746,239 字节）  
 **系统要求**：Android 7.0（API 24）及以上
 
 ---
@@ -87,7 +87,7 @@
 - 弹幕关闭时输入条一起隐藏
 - 详情页播放提示可关闭并记住
 - 兼容性诊断：检查网络、接口、指纹、播放地址，可复制报告
-- **在线更新**：GitHub Raw / gh-proxy / jsDelivr 三源并行，自动取最高版本；下载前 64KB 小样本测速（最多 3 秒），4 段并发、断点续传、MD5 校验
+- **在线更新**：GitHub Raw / gh-proxy / jsDelivr 三源并行，自动取最高版本；优先走 jsDelivr / gh-proxy 加速镜像，8 路分片并发、断点续传、MD5 校验
 - **旧版兼容**：1.0.124 等旧客户端仍读取旧静态更新源；每次发布同步覆盖同一份 `version.json` 与安装包，旧版即可直接升级
 - 隐私与数据页面：查看本地数据说明，清空搜索历史、推荐画像与不感兴趣记录
 - 关于与反馈页面：版本信息、检查更新、兼容性诊断与反馈入口
@@ -111,24 +111,24 @@
 
 ## 安装
 
-1. 下载 [`apk/QingYing-v1.1.10.apk`](apk/QingYing-v1.1.10.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
+1. 下载 [`apk/QingYing-v1.1.11.apk`](apk/QingYing-v1.1.11.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
 2. 允许「安装未知来源应用」
 3. 安装后打开，可不登录先浏览；需要关注、弹幕、收藏等功能时再登录
 
 **校验信息**
 
 ```
-版本: 1.1.10（versionCode 11010）
-大小: 7,120,553 字节
-MD5: c2e03633bb139b92217614665d1876c1
-SHA-256: 54ef9e64d87c21d8207e942fb92218f04ec1d87fb40f4d953026d5bf94029a62
+版本: 1.1.11（versionCode 11011）
+大小: 6,746,239 字节
+MD5: be3d348992480c03e6c344b2cea788ff
+SHA-256: 428fd5c684ce534c0ff0c1a01459277146201d4aefd071bdfad01285b1774271
 ```
 
 Windows PowerShell 校验：
 
 ```powershell
-Get-FileHash .\QingYing-v1.1.10.apk -Algorithm MD5
-Get-FileHash .\QingYing-v1.1.10.apk -Algorithm SHA256
+Get-FileHash .\QingYing-v1.1.11.apk -Algorithm MD5
+Get-FileHash .\QingYing-v1.1.11.apk -Algorithm SHA256
 ```
 
 ## 登录与数据说明
@@ -178,7 +178,13 @@ Get-FileHash .\QingYing-v1.1.10.apk -Algorithm SHA256
 
 ## 更新日志
 
-### v1.1.10（当前）
+### v1.1.11（当前）
+1. 更新下载加速：应用内更新优先 jsDelivr / gh-proxy 镜像，GitHub Release 直连只作为手动下载兜底
+2. 更新下载改为 8 路同主机分片并发，连接池扩到 12，避免默认每主机 5 个连接造成排队
+3. 镜像测速优先选择 CDN/代理镜像，避免 GitHub 直连前 64KB 快、后续掉速导致更新只有几 KB/s
+4. 版本清单 apkUrls 增加 jsDelivr Fastly / Gcore 备用镜像
+
+### v1.1.10
 1. 合并 1.1.9 与 1.1.10 本地改动，统一发布为 v1.1.10
 2. 搜索支持 b23.tv / bili2233.cn 短链、BV/av、完整链接与分 P 直达，覆盖系统分享、消息链接、外部 VIEW 和 bilibili:// 入口
 3. 搜索缓存与联想缓存延迟合并写入，清理时同步清空内存与持久化缓存；关注筛选失败提示与重试

@@ -1,15 +1,16 @@
 {
-  "versionCode": 11010,
-  "versionName": "1.1.10",
-  "apkUrl": "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.10/QingYing-v1.1.10.apk",
+  "versionCode": 11011,
+  "versionName": "1.1.11",
+  "apkUrl": "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.11/QingYing-v1.1.11.apk",
   "apkUrls": [
-    "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.10/QingYing-v1.1.10.apk",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.10/QingYing-v1.1.10.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.1.10.apk"
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@v1.1.11/apk/QingYing-v1.1.11.apk",
+    "https://fastly.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@v1.1.11/apk/QingYing-v1.1.11.apk",
+    "https://gcore.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@v1.1.11/apk/QingYing-v1.1.11.apk",
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.11/QingYing-v1.1.11.apk"
   ],
-  "size": 7120553,
-  "md5": "c2e03633bb139b92217614665d1876c1",
-  "changelog": "1. 合并 1.1.9 与 1.1.10 本地改动，统一发布为 v1.1.10\n2. 搜索支持 b23.tv / bili2233.cn 短链、BV/av、完整链接与分 P 直达，覆盖系统分享、消息链接、外部 VIEW 和 bilibili:// 入口\n3. 搜索缓存与联想缓存延迟合并写入，清理时同步清空内存与持久化缓存；关注筛选失败提示与重试\n4. 自动连播预取下一集详情和清晰度/流地址，保留 3 次重试、任务链保护、错误分类和通知栏重试\n5. 播放器错误后支持手动重试，修复首次准备失败重试成功后的回调补发并同步按钮文案\n6. 播放进度增加原生镜像、按时间戳合并、最多 100 条、边界夹紧，全屏切集/切清晰度/切后台/退出前保存\n7. 离线缓存增加重复任务保护、一键清理已完成和批量操作刷新\n8. 设置搜索增加清空按钮和离页清理；修复清理搜索/观看记录缓存时内存与原生进度镜像的一致性",
+  "size": 6746239,
+  "md5": "be3d348992480c03e6c344b2cea788ff",
+  "changelog": "1. 更新下载加速：应用内更新优先 jsDelivr / gh-proxy 镜像，GitHub Release 直连只作为手动下载兜底\n2. 更新下载改为 8 路同主机分片并发，连接池扩到 12，避免默认每主机 5 个连接造成排队\n3. 镜像测速优先选择 CDN/代理镜像，避免 GitHub 直连前 64KB 快、后续掉速导致更新只有几 KB/s\n4. 版本清单 apkUrls 增加 jsDelivr Fastly / Gcore 备用镜像",
   "forceUpdate": false,
   "minSupported": 10000
 }

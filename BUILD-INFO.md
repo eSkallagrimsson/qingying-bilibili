@@ -6,8 +6,8 @@
 |---|---|
 | 应用名 | 轻映 |
 | 包名 | `com.qingying.app` |
-| 版本名 | 1.1.10 |
-| 版本号 | 11010 |
+| 版本名 | 1.1.11 |
+| 版本号 | 11011 |
 | 构建类型 | debug 签名（当前沿用既有签名，便于覆盖升级） |
 | minSdk | 24（Android 7.0） |
 | targetSdk | 34（Android 14） |
@@ -89,15 +89,17 @@ https://gh-proxy.com/https://raw.githubusercontent.com/eSkallagrimsson/qingying-
 https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/version.json
 ```
 
-原生层并行拉取并校验清单格式，取 `versionCode` 最高的合法结果；旧慢源不会阻塞或覆盖新版本。有新版本则按 `apkUrls`（多源列表）测速择优，支持 HTTP Range 时启用 4 段并发下载与断点续传，下载完成后校验 `md5`，通过后调起系统安装器。
+原生层并行拉取并校验清单格式，取 `versionCode` 最高的合法结果；旧慢源不会阻塞或覆盖新版本。有新版本则按 `apkUrls`（多源列表）测速择优，支持 HTTP Range 时启用 8 路分片并发下载与断点续传，下载完成后校验 `md5`，通过后调起系统安装器。GitHub Release 直连保留为手动下载兜底，应用内更新优先使用 CDN/代理镜像。
 
 `apkUrls` 中的候选源：
 
 | 地址 | 说明 |
 |---|---|
-| GitHub Releases 直连 | 官方发布资产 |
+| `cdn.jsdelivr.net/gh/...@v1.1.11/...` | jsDelivr CDN 镜像（优先） |
+| `fastly.jsdelivr.net/gh/...` | jsDelivr Fastly 镜像 |
+| `gcore.jsdelivr.net/gh/...` | jsDelivr Gcore 镜像 |
 | `gh-proxy.com` 代理的 GitHub Releases | 国内加速镜像 |
-| `cdn.jsdelivr.net/gh/...` | jsDelivr CDN 镜像 |
+| GitHub Releases 直连 | 手动下载/最后兜底 |
 
 任一地址可用即可完成更新。若全部失效，应用内更新会提示失败，但**不影响正常使用**。
 
