@@ -1,15 +1,15 @@
 {
-  "versionCode": 11008,
-  "versionName": "1.1.8",
-  "apkUrl": "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.8/QingYing-v1.1.8.apk",
+  "versionCode": 11010,
+  "versionName": "1.1.10",
+  "apkUrl": "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.10/QingYing-v1.1.10.apk",
   "apkUrls": [
-    "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.8/QingYing-v1.1.8.apk",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.8/QingYing-v1.1.8.apk",
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.1.8.apk"
+    "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.10/QingYing-v1.1.10.apk",
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.10/QingYing-v1.1.10.apk",
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/QingYing-v1.1.10.apk"
   ],
-  "size": 7138216,
-  "md5": "dbe3ad23a1d900a8d6d1f00fe9f24659",
-  "changelog": "1. 评论点赞、播放器音量/更多/全屏及输入栏按钮改为矢量图标\n2. 播放器清晰度/倍速/定时提示改为跟随主题的原生 HUD\n3. 原生播放器设置面板跟随浅色/深色主题\n4. 点赞、投币、收藏、发送、开关加入触感反馈和轻动效\n5. 标记广告按钮收回到合适尺寸，文案改为标记广告起点/终点\n6. 修复操作提示条固定反色、拉黑重复 Toast",
+  "size": 7120553,
+  "md5": "c2e03633bb139b92217614665d1876c1",
+  "changelog": "1. 合并 1.1.9 与 1.1.10 本地改动，统一发布为 v1.1.10\n2. 搜索支持 b23.tv / bili2233.cn 短链、BV/av、完整链接与分 P 直达，覆盖系统分享、消息链接、外部 VIEW 和 bilibili:// 入口\n3. 搜索缓存与联想缓存延迟合并写入，清理时同步清空内存与持久化缓存；关注筛选失败提示与重试\n4. 自动连播预取下一集详情和清晰度/流地址，保留 3 次重试、任务链保护、错误分类和通知栏重试\n5. 播放器错误后支持手动重试，修复首次准备失败重试成功后的回调补发并同步按钮文案\n6. 播放进度增加原生镜像、按时间戳合并、最多 100 条、边界夹紧，全屏切集/切清晰度/切后台/退出前保存\n7. 离线缓存增加重复任务保护、一键清理已完成和批量操作刷新\n8. 设置搜索增加清空按钮和离页清理；修复清理搜索/观看记录缓存时内存与原生进度镜像的一致性",
   "forceUpdate": false,
   "minSupported": 10000
 }

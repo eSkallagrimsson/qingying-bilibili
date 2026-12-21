@@ -4,15 +4,15 @@
 
 > A lightweight, low-permission, ad-free third-party bilibili client for Android.
 
-![Version](https://img.shields.io/badge/version-1.1.8-ff4d8d)
+![Version](https://img.shields.io/badge/version-1.1.10-ff4d8d)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-3ddc84)
 ![APK](https://img.shields.io/badge/APK-6.8%20MB-4c8bf5)
 ![License](https://img.shields.io/badge/license-MIT%20%2B%20terms-lightgrey)
 
-[**下载 v1.1.8 APK**](apk/QingYing-v1.1.8.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
+[**下载 v1.1.10 APK**](apk/QingYing-v1.1.10.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
 
-**当前版本**：v1.1.8（versionCode 11008）  
-**安装包**：[`apk/QingYing-v1.1.8.apk`](apk/QingYing-v1.1.8.apk)（7,138,216 字节）  
+**当前版本**：v1.1.10（versionCode 11010）  
+**安装包**：[`apk/QingYing-v1.1.10.apk`](apk/QingYing-v1.1.10.apk)（7,120,553 字节）  
 **系统要求**：Android 7.0（API 24）及以上
 
 ---
@@ -111,24 +111,24 @@
 
 ## 安装
 
-1. 下载 [`apk/QingYing-v1.1.8.apk`](apk/QingYing-v1.1.8.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
+1. 下载 [`apk/QingYing-v1.1.10.apk`](apk/QingYing-v1.1.10.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
 2. 允许「安装未知来源应用」
 3. 安装后打开，可不登录先浏览；需要关注、弹幕、收藏等功能时再登录
 
 **校验信息**
 
 ```
-版本: 1.1.8（versionCode 11008）
-大小: 7,138,216 字节
-MD5: dbe3ad23a1d900a8d6d1f00fe9f24659
-SHA-256: ad1f412fccacdf545b1927feafeed13e320f02b49a5e095b8c42a9a75950e4cc
+版本: 1.1.10（versionCode 11010）
+大小: 7,120,553 字节
+MD5: c2e03633bb139b92217614665d1876c1
+SHA-256: 54ef9e64d87c21d8207e942fb92218f04ec1d87fb40f4d953026d5bf94029a62
 ```
 
 Windows PowerShell 校验：
 
 ```powershell
-Get-FileHash .\QingYing-v1.1.8.apk -Algorithm MD5
-Get-FileHash .\QingYing-v1.1.8.apk -Algorithm SHA256
+Get-FileHash .\QingYing-v1.1.10.apk -Algorithm MD5
+Get-FileHash .\QingYing-v1.1.10.apk -Algorithm SHA256
 ```
 
 ## 登录与数据说明
@@ -178,7 +178,17 @@ Get-FileHash .\QingYing-v1.1.8.apk -Algorithm SHA256
 
 ## 更新日志
 
-### v1.1.8（当前）
+### v1.1.10（当前）
+1. 合并 1.1.9 与 1.1.10 本地改动，统一发布为 v1.1.10
+2. 搜索支持 b23.tv / bili2233.cn 短链、BV/av、完整链接与分 P 直达，覆盖系统分享、消息链接、外部 VIEW 和 bilibili:// 入口
+3. 搜索缓存与联想缓存延迟合并写入，清理时同步清空内存与持久化缓存；关注筛选失败提示与重试
+4. 自动连播预取下一集详情和清晰度/流地址，保留 3 次重试、任务链保护、错误分类和通知栏重试
+5. 播放器错误后支持手动重试，修复首次准备失败重试成功后的回调补发并同步按钮文案
+6. 播放进度增加原生镜像、按时间戳合并、最多 100 条、边界夹紧，全屏切集/切清晰度/切后台/退出前保存
+7. 离线缓存增加重复任务保护、一键清理已完成和批量操作刷新
+8. 设置搜索增加清空按钮和离页清理；修复清理搜索/观看记录缓存时内存与原生进度镜像的一致性
+
+### v1.1.8
 
 - 评论点赞、播放器音量/更多/全屏及输入栏按钮改为矢量图标
 - 播放器清晰度、倍速、定时提示改为跟随主题的原生 HUD
