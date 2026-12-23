@@ -6,8 +6,8 @@
 |---|---|
 | 应用名 | 轻映 |
 | 包名 | `com.qingying.app` |
-| 版本名 | 1.1.11 |
-| 版本号 | 11011 |
+| 版本名 | 1.1.12 |
+| 版本号 | 11012 |
 | 构建类型 | debug 签名（当前沿用既有签名，便于覆盖升级） |
 | minSdk | 24（Android 7.0） |
 | targetSdk | 34（Android 14） |
@@ -95,7 +95,7 @@ https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@main/apk/version.j
 
 | 地址 | 说明 |
 |---|---|
-| `cdn.jsdelivr.net/gh/...@v1.1.11/...` | jsDelivr CDN 镜像（优先） |
+| `cdn.jsdelivr.net/gh/...@v1.1.12/...` | jsDelivr CDN 镜像（优先） |
 | `fastly.jsdelivr.net/gh/...` | jsDelivr Fastly 镜像 |
 | `gcore.jsdelivr.net/gh/...` | jsDelivr Gcore 镜像 |
 | `gh-proxy.com` 代理的 GitHub Releases | 国内加速镜像 |
