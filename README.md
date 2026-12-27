@@ -4,15 +4,15 @@
 
 > A lightweight, low-permission, ad-free third-party bilibili client for Android.
 
-![Version](https://img.shields.io/badge/version-1.1.12-ff4d8d)
+![Version](https://img.shields.io/badge/version-1.1.13-ff4d8d)
 ![Android](https://img.shields.io/badge/Android-7.0%2B-3ddc84)
 ![APK](https://img.shields.io/badge/APK-6.8%20MB-4c8bf5)
 ![License](https://img.shields.io/badge/license-MIT%20%2B%20terms-lightgrey)
 
-[**下载 v1.1.12 APK**](apk/QingYing-v1.1.12.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
+[**下载 v1.1.13 APK**](apk/QingYing-v1.1.13.apk) · [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) · [反馈问题](https://github.com/eSkallagrimsson/qingying-bilibili/issues)
 
-**当前版本**：v1.1.12（versionCode 11012）  
-**安装包**：[`apk/QingYing-v1.1.12.apk`](apk/QingYing-v1.1.12.apk)（6,976,262 字节）  
+**当前版本**：v1.1.13（versionCode 11013）  
+**安装包**：[`apk/QingYing-v1.1.13.apk`](apk/QingYing-v1.1.13.apk)（6,988,568 字节）  
 **系统要求**：Android 7.0（API 24）及以上
 
 ---
@@ -111,24 +111,24 @@
 
 ## 安装
 
-1. 下载 [`apk/QingYing-v1.1.12.apk`](apk/QingYing-v1.1.12.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
+1. 下载 [`apk/QingYing-v1.1.13.apk`](apk/QingYing-v1.1.13.apk)，或从 [GitHub Releases](https://github.com/eSkallagrimsson/qingying-bilibili/releases) 获取
 2. 允许「安装未知来源应用」
 3. 安装后打开，可不登录先浏览；需要关注、弹幕、收藏等功能时再登录
 
 **校验信息**
 
 ```
-版本: 1.1.12（versionCode 11012）
-大小: 6,976,262 字节
-MD5: 0790fa1eec94ad574d3e9479a80eb80a
-SHA-256: 86e775b506b57aa8b34d11790db4ae49fe22bc4e3ad74d5fc63e06ad941a5ecc
+版本: 1.1.13（versionCode 11013）
+大小: 6,988,568 字节
+MD5: daca7c66580ece9d47924a1e1607a270
+SHA-256: ee6802baaae07da913e8f8956eb59ae2348f43ff8b708f1ecd4ffd7eb16c111e
 ```
 
 Windows PowerShell 校验：
 
 ```powershell
-Get-FileHash .\QingYing-v1.1.12.apk -Algorithm MD5
-Get-FileHash .\QingYing-v1.1.12.apk -Algorithm SHA256
+Get-FileHash .\QingYing-v1.1.13.apk -Algorithm MD5
+Get-FileHash .\QingYing-v1.1.13.apk -Algorithm SHA256
 ```
 
 ## 登录与数据说明
@@ -178,7 +178,10 @@ Get-FileHash .\QingYing-v1.1.12.apk -Algorithm SHA256
 
 ## 更新日志
 
-### v1.1.12（当前）
+### v1.1.13（当前）
+- 弱网播放对齐 BiliPai 并自动切换多 CDN；未登录支持 1080P 试用轨；动态支持转发视频、分享视频与直播预约；修复滑动评论时弹幕粘滞
+
+### v1.1.12
 1. 首页分区频道支持持续下滑分页、顶部下拉刷新和点击当前页签换一批
 2. 修复分区推荐流作者字段显示 [object Object] 的问题
 3. 动态正文支持 rich_text_nodes 表情图片正常显示

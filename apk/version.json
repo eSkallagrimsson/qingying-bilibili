@@ -1,16 +1,16 @@
 {
-  "versionCode": 11012,
-  "versionName": "1.1.12",
-  "apkUrl": "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.12/QingYing-v1.1.12.apk",
+  "versionCode": 11013,
+  "versionName": "1.1.13",
+  "apkUrl": "https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.13/QingYing-v1.1.13.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@v1.1.12/apk/QingYing-v1.1.12.apk",
-    "https://fastly.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@v1.1.12/apk/QingYing-v1.1.12.apk",
-    "https://gcore.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@v1.1.12/apk/QingYing-v1.1.12.apk",
-    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.12/QingYing-v1.1.12.apk"
+    "https://cdn.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@v1.1.13/apk/QingYing-v1.1.13.apk",
+    "https://fastly.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@v1.1.13/apk/QingYing-v1.1.13.apk",
+    "https://gcore.jsdelivr.net/gh/eSkallagrimsson/qingying-bilibili@v1.1.13/apk/QingYing-v1.1.13.apk",
+    "https://gh-proxy.com/https://github.com/eSkallagrimsson/qingying-bilibili/releases/download/v1.1.13/QingYing-v1.1.13.apk"
   ],
-  "size": 6976262,
-  "md5": "0790fa1eec94ad574d3e9479a80eb80a",
-  "changelog": "1. 首页分区频道支持持续下滑分页、顶部下拉刷新和点击当前页签换一批\n2. 修复分区推荐流作者字段显示 [object Object] 的问题\n3. 动态正文支持 rich_text_nodes 表情图片正常显示\n4. 播放加载预取当前视频地址，首帧缓冲降低，减少起播等待\n5. 后台播放稳定后重置重试预算、增加重连次数与 CPU 唤醒锁，降低长时后台中断\n6. 长按卡片拉黑阈值提高到 700ms / 18px，降低误触\n7. 切换视频首帧前遮挡旧画面，修复上一支视频残影\n8. 修复返回键层级：评论大图先关闭，详情页按返回直接回上一界面\n9. 评论/动态图片支持长按保存到本机相册",
+  "size": 6988568,
+  "md5": "daca7c66580ece9d47924a1e1607a270",
+  "changelog": "弱网播放对齐 BiliPai 并自动切换多 CDN；未登录支持 1080P 试用轨；动态支持转发视频、分享视频与直播预约；修复滑动评论时弹幕粘滞",
   "forceUpdate": false,
   "minSupported": 10000
 }
